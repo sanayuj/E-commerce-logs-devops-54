@@ -1,0 +1,10 @@
+Order ID: ORD001 — Product: Laptop — Qty: 1 — Price: ₹55,000 — Status: Delivered
+Order ID: ORD002 — Product: Wireless Mouse — Qty: 2 — Price: ₹799 — Status: Shipped
+Order ID: ORD003 — Product: Bluetooth Headphones — Qty: 1 — Price: ₹1,999 — Status: Processing
+Order ID: ORD004 — Product: Mobile Phone — Qty: 1 — Price: ₹18,499 — Status: Delivered
+Order ID: ORD005 — Product: Keyboard — Qty: 1 — Price: ₹1,299 — Status: Cancelled
+Order ID: ORD006 — Product: Smartwatch — Qty: 1 — Price: ₹3,499 — Status: Out for Delivery
+Order ID: ORD007 — Product: Power Bank — Qty: 1 — Price: ₹899 — Status: Delivered
+Order ID: ORD008 — Product: USB Cable — Qty: 3 — Price: ₹299 — Status: Shipped
+Order ID: ORD009 — Product: Tablet — Qty: 1 — Price: ₹12,999 — Status: Processing
+Order ID: ORD010 — Product: Earbuds — Qty: 1 — Price: ₹1,499 — Status: Delivered

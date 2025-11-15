@@ -1,0 +1,4 @@
+4.0K	/home/e-commerce/var/orders/pending
+12K	/home/e-commerce/var/orders/logs
+8.0K	/home/e-commerce/var/orders/completed
+32K	/home/e-commerce/var/orders
